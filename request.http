@@ -1,0 +1,143 @@
+### Home
+GET http://localhost:3000/
+
+###
+
+POST http://localhost:3000/create-file
+Content-Type: application/json
+
+{
+  "fileName": "demo.txt",
+  "content": "Hello Express!"
+}
+
+###
+
+GET http://localhost:3000/read-file/demo.txt
+
+###
+
+PUT http://localhost:3000/update-file
+Content-Type: application/json
+
+{
+  "fileName": "demo.txt",
+  "content": "Updated Content"
+}
+
+###
+
+GET http://localhost:3000/files
+
+###
+
+PUT http://localhost:3000/rename-file
+Content-Type: application/json
+
+{
+  "oldFileName": "demo.txt",
+  "newFileName": "newDemo.txt"
+}
+
+###
+
+POST http://localhost:3000/create-folder
+Content-Type: application/json
+
+{
+  "folderName": "myFolder"
+}
+
+###
+
+DELETE http://localhost:3000/delete-folder/myFolder
+
+###
+
+POST http://localhost:3000/create-file
+Content-Type: application/json
+
+{
+  "fileName": "source.txt",
+  "content": "Hello Copy"
+}
+
+###
+
+POST http://localhost:3000/copy-file
+Content-Type: application/json
+
+{
+  "sourceFile": "source.txt",
+  "destinationFile": "copy.txt"
+}
+
+###
+
+POST http://localhost:3000/move-file
+Content-Type: application/json
+
+{
+  "sourceFile": "copy.txt",
+  "destinationFile": "moved.txt"
+}
+
+###
+
+GET http://localhost:3000/file-size/source.txt
+
+###
+
+PUT http://localhost:3000/append-file
+Content-Type: application/json
+
+{
+  "fileName": "source.txt",
+  "content": "This is appended text."
+}
+
+###
+
+GET http://localhost:3000/file-info/source.txt
+
+###
+
+POST http://localhost:3000/search-text
+Content-Type: application/json
+
+{
+  "fileName": "source.txt",
+  "searchWord": "Hello"
+}
+
+###
+
+GET http://localhost:3000/count-words/source.txt
+
+###
+
+GET http://localhost:3000/extension/source.txt
+
+###
+
+GET http://localhost:3000/count-lines/source.txt
+
+###
+
+GET http://localhost:3000/count-characters/source.txt
+
+###
+
+GET http://localhost:3000/search-file/source
+
+###
+
+GET http://localhost:3000/only-files
+
+###
+
+GET http://localhost:3000/only-folders
+
+###
+
+DELETE http://localhost:3000/delete-file/newDemo.txt
